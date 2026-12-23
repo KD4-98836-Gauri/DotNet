@@ -1,0 +1,16 @@
+C:\Users\anike\Downloads\D Divice\CDAC-Ac-Aug\Classwork\C# ASPNET\SELF_STUDY\02_Self_Study\bin\Debug\net10.0\02_Self_Study.exe
+C:\Users\anike\Downloads\D Divice\CDAC-Ac-Aug\Classwork\C# ASPNET\SELF_STUDY\02_Self_Study\bin\Debug\net10.0\02_Self_Study.deps.json
+C:\Users\anike\Downloads\D Divice\CDAC-Ac-Aug\Classwork\C# ASPNET\SELF_STUDY\02_Self_Study\bin\Debug\net10.0\02_Self_Study.runtimeconfig.json
+C:\Users\anike\Downloads\D Divice\CDAC-Ac-Aug\Classwork\C# ASPNET\SELF_STUDY\02_Self_Study\bin\Debug\net10.0\02_Self_Study.runtimeconfig.dev.json
+C:\Users\anike\Downloads\D Divice\CDAC-Ac-Aug\Classwork\C# ASPNET\SELF_STUDY\02_Self_Study\bin\Debug\net10.0\02_Self_Study.dll
+C:\Users\anike\Downloads\D Divice\CDAC-Ac-Aug\Classwork\C# ASPNET\SELF_STUDY\02_Self_Study\bin\Debug\net10.0\02_Self_Study.pdb
+C:\Users\anike\Downloads\D Divice\CDAC-Ac-Aug\Classwork\C# ASPNET\SELF_STUDY\02_Self_Study\obj\Debug\net10.0\02_Self_Study.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anike\Downloads\D Divice\CDAC-Ac-Aug\Classwork\C# ASPNET\SELF_STUDY\02_Self_Study\obj\Debug\net10.0\02_Self_Study.AssemblyInfoInputs.cache
+C:\Users\anike\Downloads\D Divice\CDAC-Ac-Aug\Classwork\C# ASPNET\SELF_STUDY\02_Self_Study\obj\Debug\net10.0\02_Self_Study.AssemblyInfo.cs
+C:\Users\anike\Downloads\D Divice\CDAC-Ac-Aug\Classwork\C# ASPNET\SELF_STUDY\02_Self_Study\obj\Debug\net10.0\02_Self_Study.csproj.CoreCompileInputs.cache
+C:\Users\anike\Downloads\D Divice\CDAC-Ac-Aug\Classwork\C# ASPNET\SELF_STUDY\02_Self_Study\obj\Debug\net10.0\02_Self_Study.dll
+C:\Users\anike\Downloads\D Divice\CDAC-Ac-Aug\Classwork\C# ASPNET\SELF_STUDY\02_Self_Study\obj\Debug\net10.0\refint\02_Self_Study.dll
+C:\Users\anike\Downloads\D Divice\CDAC-Ac-Aug\Classwork\C# ASPNET\SELF_STUDY\02_Self_Study\obj\Debug\net10.0\02_Self_Study.pdb
+C:\Users\anike\Downloads\D Divice\CDAC-Ac-Aug\Classwork\C# ASPNET\SELF_STUDY\02_Self_Study\obj\Debug\net10.0\02_Self_Study.genruntimeconfig.cache
+C:\Users\anike\Downloads\D Divice\CDAC-Ac-Aug\Classwork\C# ASPNET\SELF_STUDY\02_Self_Study\obj\Debug\net10.0\ref\02_Self_Study.dll
+C:\Users\anike\Downloads\D Divice\CDAC-Ac-Aug\Classwork\C# ASPNET\SELF_STUDY\02_Self_Study\obj\Debug\net10.0\02_Self_.2F9DE60F.Up2Date

@@ -1,0 +1,16 @@
+C:\Users\anike\Downloads\D Divice\CDAC-Ac-Aug\Classwork\C# ASPNET\SELF_STUDY\06_Self_Assignment\bin\Debug\net10.0\06_Self_Assignment.exe
+C:\Users\anike\Downloads\D Divice\CDAC-Ac-Aug\Classwork\C# ASPNET\SELF_STUDY\06_Self_Assignment\bin\Debug\net10.0\06_Self_Assignment.deps.json
+C:\Users\anike\Downloads\D Divice\CDAC-Ac-Aug\Classwork\C# ASPNET\SELF_STUDY\06_Self_Assignment\bin\Debug\net10.0\06_Self_Assignment.runtimeconfig.json
+C:\Users\anike\Downloads\D Divice\CDAC-Ac-Aug\Classwork\C# ASPNET\SELF_STUDY\06_Self_Assignment\bin\Debug\net10.0\06_Self_Assignment.runtimeconfig.dev.json
+C:\Users\anike\Downloads\D Divice\CDAC-Ac-Aug\Classwork\C# ASPNET\SELF_STUDY\06_Self_Assignment\bin\Debug\net10.0\06_Self_Assignment.dll
+C:\Users\anike\Downloads\D Divice\CDAC-Ac-Aug\Classwork\C# ASPNET\SELF_STUDY\06_Self_Assignment\bin\Debug\net10.0\06_Self_Assignment.pdb
+C:\Users\anike\Downloads\D Divice\CDAC-Ac-Aug\Classwork\C# ASPNET\SELF_STUDY\06_Self_Assignment\obj\Debug\net10.0\06_Self_Assignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anike\Downloads\D Divice\CDAC-Ac-Aug\Classwork\C# ASPNET\SELF_STUDY\06_Self_Assignment\obj\Debug\net10.0\06_Self_Assignment.AssemblyInfoInputs.cache
+C:\Users\anike\Downloads\D Divice\CDAC-Ac-Aug\Classwork\C# ASPNET\SELF_STUDY\06_Self_Assignment\obj\Debug\net10.0\06_Self_Assignment.AssemblyInfo.cs
+C:\Users\anike\Downloads\D Divice\CDAC-Ac-Aug\Classwork\C# ASPNET\SELF_STUDY\06_Self_Assignment\obj\Debug\net10.0\06_Self_Assignment.csproj.CoreCompileInputs.cache
+C:\Users\anike\Downloads\D Divice\CDAC-Ac-Aug\Classwork\C# ASPNET\SELF_STUDY\06_Self_Assignment\obj\Debug\net10.0\06_Self_Assignment.dll
+C:\Users\anike\Downloads\D Divice\CDAC-Ac-Aug\Classwork\C# ASPNET\SELF_STUDY\06_Self_Assignment\obj\Debug\net10.0\refint\06_Self_Assignment.dll
+C:\Users\anike\Downloads\D Divice\CDAC-Ac-Aug\Classwork\C# ASPNET\SELF_STUDY\06_Self_Assignment\obj\Debug\net10.0\06_Self_Assignment.pdb
+C:\Users\anike\Downloads\D Divice\CDAC-Ac-Aug\Classwork\C# ASPNET\SELF_STUDY\06_Self_Assignment\obj\Debug\net10.0\06_Self_Assignment.genruntimeconfig.cache
+C:\Users\anike\Downloads\D Divice\CDAC-Ac-Aug\Classwork\C# ASPNET\SELF_STUDY\06_Self_Assignment\obj\Debug\net10.0\ref\06_Self_Assignment.dll
+C:\Users\anike\Downloads\D Divice\CDAC-Ac-Aug\Classwork\C# ASPNET\SELF_STUDY\06_Self_Assignment\obj\Debug\net10.0\06_Self_.D4E3D49C.Up2Date
