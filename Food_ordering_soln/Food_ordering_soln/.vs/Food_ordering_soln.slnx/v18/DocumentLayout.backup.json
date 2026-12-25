@@ -1,0 +1,386 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|c:\\users\\sandh\\onedrive\\desktop\\labmvc\\food_ordering_soln\\foodordering\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sandh\\AppData\\Local\\Temp\\~vspu12wp5f.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|",
+      "UntitledItemName": "SQLQuery1.sql"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|c:\\users\\sandh\\onedrive\\desktop\\labmvc\\food_ordering_soln\\foodordering\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|c:\\users\\sandh\\onedrive\\desktop\\labmvc\\food_ordering_soln\\foodordering\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|c:\\users\\sandh\\onedrive\\desktop\\labmvc\\food_ordering_soln\\foodordering\\controllers\\foodcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\controllers\\foodcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|c:\\users\\sandh\\onedrive\\desktop\\labmvc\\food_ordering_soln\\foodordering\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|c:\\users\\sandh\\onedrive\\desktop\\labmvc\\food_ordering_soln\\foodordering\\dtos\\cartitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\dtos\\cartitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|c:\\users\\sandh\\onedrive\\desktop\\labmvc\\food_ordering_soln\\foodordering\\dtos\\placeorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\dtos\\placeorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|c:\\users\\sandh\\onedrive\\desktop\\labmvc\\food_ordering_soln\\foodordering\\foodordering.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\foodordering.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|c:\\users\\sandh\\onedrive\\desktop\\labmvc\\food_ordering_soln\\foodordering\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|c:\\users\\sandh\\onedrive\\desktop\\labmvc\\food_ordering_soln\\foodordering\\models\\resulthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\models\\resulthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|c:\\users\\sandh\\onedrive\\desktop\\labmvc\\food_ordering_soln\\foodordering\\models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|c:\\users\\sandh\\onedrive\\desktop\\labmvc\\food_ordering_soln\\foodordering\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|c:\\users\\sandh\\onedrive\\desktop\\labmvc\\food_ordering_soln\\foodordering\\models\\food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\models\\food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|c:\\users\\sandh\\onedrive\\desktop\\labmvc\\food_ordering_soln\\foodordering\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|c:\\users\\sandh\\onedrive\\desktop\\labmvc\\food_ordering_soln\\foodordering\\models\\apiresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\models\\apiresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|c:\\users\\sandh\\onedrive\\desktop\\labmvc\\food_ordering_soln\\foodordering\\dtos\\updatemobiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\dtos\\updatemobiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|c:\\users\\sandh\\onedrive\\desktop\\labmvc\\food_ordering_soln\\foodordering\\dtos\\foodcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\dtos\\foodcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|c:\\users\\sandh\\onedrive\\desktop\\labmvc\\food_ordering_soln\\foodordering\\dtos\\signupdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\dtos\\signupdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|c:\\users\\sandh\\onedrive\\desktop\\labmvc\\food_ordering_soln\\foodordering\\dtos\\signindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5469CE12-A76B-37CC-C9DC-247BA73EA41B}|FoodOrdering\\FoodOrdering.csproj|solutionrelative:foodordering\\dtos\\signindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sandh\\AppData\\Local\\Temp\\~vspu12wp5f.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "UntitledItemName": "SQLQuery1.sql"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sandh\\AppData\\Local\\Temp\\~vspu12wp5f.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|ResultFrame",
+      "UntitledItemName": "SQLQuery1.sql"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SQLQuery1.sql ",
+              "DocumentMoniker": "C:\\Users\\sandh\\AppData\\Local\\Temp\\~vspu12wp5f.sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\Temp\\~vspu12wp5f.sql",
+              "ToolTip": "SQLQuery1.sql *",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-12-20T12:46:54.686Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2 "
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "FoodOrdering\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "FoodOrdering\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAgwEkAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T12:29:10.81Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FoodController.cs",
+              "DocumentMoniker": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\Controllers\\FoodController.cs",
+              "RelativeDocumentMoniker": "FoodOrdering\\Controllers\\FoodController.cs",
+              "ToolTip": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\Controllers\\FoodController.cs",
+              "RelativeToolTip": "FoodOrdering\\Controllers\\FoodController.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAArwF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T12:28:51.449Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "FoodOrdering\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\Controllers\\UserController.cs",
+              "RelativeToolTip": "FoodOrdering\\Controllers\\UserController.cs",
+              "ViewState": "AgIAALMAAAAAAAAAAAAswMUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T12:28:25.56Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CartItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\DTOs\\CartItemDto.cs",
+              "RelativeDocumentMoniker": "FoodOrdering\\DTOs\\CartItemDto.cs",
+              "ToolTip": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\DTOs\\CartItemDto.cs",
+              "RelativeToolTip": "FoodOrdering\\DTOs\\CartItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T12:11:58.162Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\appsettings.json",
+              "RelativeDocumentMoniker": "FoodOrdering\\appsettings.json",
+              "ToolTip": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\appsettings.json",
+              "RelativeToolTip": "FoodOrdering\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-20T11:59:43.173Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PlaceOrderDto.cs",
+              "DocumentMoniker": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\DTOs\\PlaceOrderDto.cs",
+              "RelativeDocumentMoniker": "FoodOrdering\\DTOs\\PlaceOrderDto.cs",
+              "ToolTip": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\DTOs\\PlaceOrderDto.cs",
+              "RelativeToolTip": "FoodOrdering\\DTOs\\PlaceOrderDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T12:36:58.044Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\Program.cs",
+              "RelativeDocumentMoniker": "FoodOrdering\\Program.cs",
+              "ToolTip": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\Program.cs",
+              "RelativeToolTip": "FoodOrdering\\Program.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAADUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T12:00:42.701Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\Models\\User.cs",
+              "RelativeDocumentMoniker": "FoodOrdering\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\Models\\User.cs",
+              "RelativeToolTip": "FoodOrdering\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T12:17:40.243Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OrderDetail.cs",
+              "DocumentMoniker": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\Models\\OrderDetail.cs",
+              "RelativeDocumentMoniker": "FoodOrdering\\Models\\OrderDetail.cs",
+              "ToolTip": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\Models\\OrderDetail.cs",
+              "RelativeToolTip": "FoodOrdering\\Models\\OrderDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T12:16:39.224Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "FoodOrdering\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\Models\\Order.cs",
+              "RelativeToolTip": "FoodOrdering\\Models\\Order.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T12:16:35.843Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Food.cs",
+              "DocumentMoniker": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\Models\\Food.cs",
+              "RelativeDocumentMoniker": "FoodOrdering\\Models\\Food.cs",
+              "ToolTip": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\Models\\Food.cs",
+              "RelativeToolTip": "FoodOrdering\\Models\\Food.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T12:13:08.922Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ApiResult.cs",
+              "DocumentMoniker": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\Models\\ApiResult.cs",
+              "RelativeDocumentMoniker": "FoodOrdering\\Models\\ApiResult.cs",
+              "ToolTip": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\Models\\ApiResult.cs",
+              "RelativeToolTip": "FoodOrdering\\Models\\ApiResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T12:01:53.313Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FoodOrdering",
+              "DocumentMoniker": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\FoodOrdering.csproj",
+              "RelativeDocumentMoniker": "FoodOrdering\\FoodOrdering.csproj",
+              "ToolTip": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\FoodOrdering.csproj",
+              "RelativeToolTip": "FoodOrdering\\FoodOrdering.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-20T12:06:42.775Z",
+              "EditorCaption": "",
+              "OwnerCaption": "FoodOrdering"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UpdateMobileDto.cs",
+              "DocumentMoniker": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\DTOs\\UpdateMobileDto.cs",
+              "RelativeDocumentMoniker": "FoodOrdering\\DTOs\\UpdateMobileDto.cs",
+              "ToolTip": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\DTOs\\UpdateMobileDto.cs",
+              "RelativeToolTip": "FoodOrdering\\DTOs\\UpdateMobileDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T12:08:45.79Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ResultHelper.cs",
+              "DocumentMoniker": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\Models\\ResultHelper.cs",
+              "RelativeDocumentMoniker": "FoodOrdering\\Models\\ResultHelper.cs",
+              "ToolTip": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\Models\\ResultHelper.cs",
+              "RelativeToolTip": "FoodOrdering\\Models\\ResultHelper.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAwBUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T12:02:39.205Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FoodCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\DTOs\\FoodCreateDto.cs",
+              "RelativeDocumentMoniker": "FoodOrdering\\DTOs\\FoodCreateDto.cs",
+              "ToolTip": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\DTOs\\FoodCreateDto.cs",
+              "RelativeToolTip": "FoodOrdering\\DTOs\\FoodCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T12:11:18.359Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "FoodOrdering\\Models\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "FoodOrdering\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T11:59:22.81Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SignupDto.cs",
+              "DocumentMoniker": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\DTOs\\SignupDto.cs",
+              "RelativeDocumentMoniker": "FoodOrdering\\DTOs\\SignupDto.cs",
+              "ToolTip": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\DTOs\\SignupDto.cs",
+              "RelativeToolTip": "FoodOrdering\\DTOs\\SignupDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T12:08:08.353Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SigninDto.cs",
+              "DocumentMoniker": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\DTOs\\SigninDto.cs",
+              "RelativeDocumentMoniker": "FoodOrdering\\DTOs\\SigninDto.cs",
+              "ToolTip": "C:\\Users\\sandh\\OneDrive\\Desktop\\LABMVC\\Food_ordering_soln\\FoodOrdering\\DTOs\\SigninDto.cs",
+              "RelativeToolTip": "FoodOrdering\\DTOs\\SigninDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T12:08:26.581Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

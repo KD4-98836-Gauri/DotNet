@@ -1,0 +1,11 @@
+@FoodOrdering_HostAddress = http://localhost:5097
+
+GET {{FoodOrdering_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{FoodOrdering_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
