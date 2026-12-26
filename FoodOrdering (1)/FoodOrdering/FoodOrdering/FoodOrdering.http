@@ -1,0 +1,82 @@
+@baseUrl = https://localhost:7167
+@email = swapnil.lab@example.com
+@token = paste-token-here
+@fid = 1
+
+### 1. Signup
+POST {{baseUrl}}/user/signup
+Content-Type: application/json
+
+{
+  "name": "Swapnil Mohim",
+  "mobile": "9876543210",
+  "email": "{{email}}",
+  "password": "pass123"
+}
+
+### 2. Signin
+POST {{baseUrl}}/user/signin
+Content-Type: application/json
+
+{
+  "email": "{{email}}",
+  "password": "pass123"
+}
+
+### 3. Profile
+GET {{baseUrl}}/user
+Authorization: Bearer {{token}}
+
+### 4. Update mobile
+PUT {{baseUrl}}/user/mobile
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "mobile": "9988776655"
+}
+
+### 5. Add food (optional image)
+POST {{baseUrl}}/food
+Authorization: Bearer {{token}}
+Content-Type: multipart/form-data; boundary=FoodBoundary
+
+--FoodBoundary
+Content-Disposition: form-data; name="name"
+
+Veg Pizza
+--FoodBoundary
+Content-Disposition: form-data; name="price"
+
+250
+--FoodBoundary
+Content-Disposition: form-data; name="description"
+
+Fresh veggie pizza
+--FoodBoundary--
+
+### 6. Public menu
+GET {{baseUrl}}/food/menu
+
+### 7. Place order
+POST {{baseUrl}}/order
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "cartItems": [
+    {
+      "fid": {{fid}},
+      "quantity": 2
+    }
+  ]
+}
+
+### 8. My orders
+GET {{baseUrl}}/order
+Authorization: Bearer {{token}}
+
+### 9. Delete test account and its orders
+DELETE {{baseUrl}}/user
+Authorization: Bearer {{token}}
+
